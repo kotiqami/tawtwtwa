@@ -1,0 +1,15 @@
+*{padding: 5px;}
+
+ul li{
+    font-size: 14px;
+    padding: 0px;
+    color: gray;
+    list-style-type: none;
+}
+
+.button{
+    width: 250px;
+    height: 40px;
+    background-color: hsl(71, 73%, 54%);
+    border: none;
+}
